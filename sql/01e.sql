@@ -1,3 +1,5 @@
+-- e) Number of REJECTED applications per education programme name within Data/IT
+
 SELECT
     Utbildningsnamn,
     COUNT(*) AS antal_avslagna

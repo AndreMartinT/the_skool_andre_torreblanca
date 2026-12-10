@@ -1,3 +1,5 @@
+-- b) Number of APPROVED applications per education area
+
 SELECT
     Utbildningsområde,
     COUNT(*) AS antal_beviljade

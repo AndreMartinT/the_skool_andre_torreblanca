@@ -1,3 +1,5 @@
+-- c) Number of REJECTED applications per education area
+
 SELECT
     Utbildningsområde,
     COUNT(*) AS antal_avslagna

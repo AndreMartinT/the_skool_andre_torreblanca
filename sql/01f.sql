@@ -1,3 +1,5 @@
+-- f) Number of APPROVED applications per education provider administrative unit and education programme name within Data/IT
+
 SELECT
     "Utbildningsanordnare administrativ enhet",
     Utbildningsnamn,
