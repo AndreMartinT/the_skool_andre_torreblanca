@@ -74,6 +74,7 @@ In duckdb ui and jupyter notebook
 
 ![Task 1 Results](images/task1_results.png)
 ![Task 1 Results](images/task1_resultsduckdb.png)
+![Task 1 Results](images/task1_resultsduckdbUI.png)
 
 ---
 
